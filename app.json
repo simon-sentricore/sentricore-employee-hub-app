@@ -1,0 +1,56 @@
+{
+  "expo": {
+    "name": "SentriCore Hub",
+    "slug": "sentricore-hub",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "sentricorehub",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#03051E",
+    "primaryColor": "#A32BFF",
+    "ios": {
+      "bundleIdentifier": "com.sentricore.employeehub",
+      "supportsTablet": true,
+      "infoPlist": {
+        "CFBundleDisplayName": "SentriCore Hub",
+        "ITSAppUsesNonExemptEncryption": false,
+        "NSAppTransportSecurity": {
+          "NSAllowsArbitraryLoads": false
+        }
+      }
+    },
+    "android": {
+      "package": "com.sentricore.employeehub",
+      "adaptiveIcon": {
+        "backgroundColor": "#03051E",
+        "foregroundImage": "./assets/images/adaptive-icon.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/images/favicon.png",
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font",
+      "expo-sharing",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#03051E",
+          "image": "./assets/images/splash-icon.png",
+          "imageWidth": 240,
+          "resizeMode": "contain"
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "hubOrigin": "https://people.sentricore.uk.com"
+    }
+  }
+}
